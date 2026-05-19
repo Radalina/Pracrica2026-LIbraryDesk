@@ -1,0 +1,21 @@
+{
+  "LoanDurationDays": 14,
+  "MaxBooksPerUser": 5,
+  "PenaltyPerDay": 2.00,
+  "RemindBeforeDays": 2,
+  "NotifyOnOverdue": true,
+  "SendEmailNotifications": true,
+  "LibraryName": "Biblioteca Central\u0103",
+  "Address": "chisinau",
+  "Phone": "062075725",
+  "Email": "uggugu",
+  "EnableRecommendations": true,
+  "KeepBorrowHistory": true,
+  "EnableRatings": true,
+  "AdminPassword": "admin",
+  "LastBackup": null,
+  "Theme": "Light",
+  "Language": "ro",
+  "UserAvatarPath": "C:\\Users\\radal\\OneDrive\\Pictures\\9046674.jpg",
+  "AdminAvatarPath": ""
+}

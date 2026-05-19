@@ -1,0 +1,152 @@
+[
+  {
+    "Id": "9b5c3196-d2a3-46d9-b22b-a3f4988566cb",
+    "Title": "Morome\u021Bii",
+    "Author": "Marin Preda",
+    "CoverImagePath": "C:\\Users\\radal\\OneDrive\\Pictures\\8effdb5b-ce1b-4180-a3ca-312536a388f0.png",
+    "IsBorrowed": true,
+    "BorrowedBy": "Radu Nistor",
+    "DueDate": "2026-05-17T00:00:00+03:00",
+    "Rating": 4.2
+  },
+  {
+    "Id": "a4f6cd4a-3648-46ce-88db-56b609b76c45",
+    "Title": "Adina",
+    "Author": "G. C\u0103linescu",
+    "CoverImagePath": "C:\\Users\\radal\\OneDrive\\Pictures\\a85d713c-e0ef-4bd4-8a34-1bfcd16d5499.jpeg",
+    "IsBorrowed": true,
+    "BorrowedBy": "Ana Popesscu",
+    "DueDate": "2026-05-21T00:00:00+03:00",
+    "Rating": 4.1
+  },
+  {
+    "Id": "cf92b3e7-f25f-4dd8-98b4-d8787a9501e9",
+    "Title": "Luceaf\u0103rul",
+    "Author": "Mihai Eminescu",
+    "CoverImagePath": "",
+    "IsBorrowed": true,
+    "BorrowedBy": "Ion Pop",
+    "DueDate": "2026-05-27T00:00:00+03:00",
+    "Rating": 4.6
+  },
+  {
+    "Id": "cd66e50a-99ff-4ca7-bc23-6ed50b329c6c",
+    "Title": "Carte 1",
+    "Author": "Autor 1",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.1
+  },
+  {
+    "Id": "249786e6-9f7b-4959-9bdc-932b54bbb7fc",
+    "Title": "Carte 2",
+    "Author": "Autor 2",
+    "CoverImagePath": "",
+    "IsBorrowed": true,
+    "BorrowedBy": "Sorin",
+    "DueDate": "2026-05-29T00:00:00+03:00",
+    "Rating": 4.2
+  },
+  {
+    "Id": "5a7168c5-2674-4550-8620-1e2e2105d4af",
+    "Title": "Carte 3",
+    "Author": "Autor 3",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.3
+  },
+  {
+    "Id": "09e01b65-e1ba-4b4b-a15b-dc9e02921664",
+    "Title": "Carte 4",
+    "Author": "Autor 4",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.4
+  },
+  {
+    "Id": "864509c9-39f3-41c5-b0fd-a79593ee0b7e",
+    "Title": "Carte 5",
+    "Author": "Autor 5",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4
+  },
+  {
+    "Id": "7d7a9605-04e1-45af-92ef-0dff84021330",
+    "Title": "Carte 6",
+    "Author": "Autor 6",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.1
+  },
+  {
+    "Id": "c2d5ec86-b543-45fb-80cf-23b53190e6d8",
+    "Title": "Carte 7",
+    "Author": "Autor 7",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.2
+  },
+  {
+    "Id": "16d749c8-6f5c-4c46-bdd0-492ea7c864b2",
+    "Title": "Carte 8",
+    "Author": "Autor 8",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.3
+  },
+  {
+    "Id": "ef5431a7-7972-42c5-8559-d5bfd9f2e751",
+    "Title": "Carte 9",
+    "Author": "Autor 9",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.4
+  },
+  {
+    "Id": "40844fd3-aaab-48ce-91ef-815f8f328a7d",
+    "Title": "Carte 10",
+    "Author": "Autor 10",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4
+  },
+  {
+    "Id": "9d27f860-5265-4578-83d1-1ee92d777864",
+    "Title": "Carte 11",
+    "Author": "Autor 11",
+    "CoverImagePath": "",
+    "IsBorrowed": false,
+    "BorrowedBy": null,
+    "DueDate": null,
+    "Rating": 4.1
+  },
+  {
+    "Id": "0a217af8-65f2-49cc-ab2e-86190df71f53",
+    "Title": "Carte 12",
+    "Author": "Autor 12",
+    "CoverImagePath": "",
+    "IsBorrowed": true,
+    "BorrowedBy": "Sorin",
+    "DueDate": "2026-05-29T00:00:00+03:00",
+    "Rating": 4.2
+  }
+]
