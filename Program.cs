@@ -13,6 +13,7 @@ namespace Library
             Application.SetCompatibleTextRenderingDefault(false);
 
             // Aceasta este linia critică:
+            // In loc sa pornim direct Mainform,pornim cu LoginForm
             Application.Run(new LoginForm());
         }
     }
