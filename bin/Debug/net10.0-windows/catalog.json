@@ -44,20 +44,10 @@
     "Title": "Carte 2",
     "Author": "Autor 2",
     "CoverImagePath": "",
-    "IsBorrowed": true,
-    "BorrowedBy": "Sorin",
-    "DueDate": "2026-05-29T00:00:00+03:00",
-    "Rating": 4.2
-  },
-  {
-    "Id": "5a7168c5-2674-4550-8620-1e2e2105d4af",
-    "Title": "Carte 3",
-    "Author": "Autor 3",
-    "CoverImagePath": "",
     "IsBorrowed": false,
     "BorrowedBy": null,
     "DueDate": null,
-    "Rating": 4.3
+    "Rating": 4.2
   },
   {
     "Id": "09e01b65-e1ba-4b4b-a15b-dc9e02921664",
@@ -134,9 +124,9 @@
     "Title": "Carte 11",
     "Author": "Autor 11",
     "CoverImagePath": "",
-    "IsBorrowed": false,
-    "BorrowedBy": null,
-    "DueDate": null,
+    "IsBorrowed": true,
+    "BorrowedBy": "Sorin",
+    "DueDate": "2026-06-03T00:00:00+03:00",
     "Rating": 4.1
   },
   {

@@ -20,6 +20,10 @@ namespace Library.Forms
         {
             btnClose.Click += (s, e) => Application.Exit();
             btnRegister.Click += BtnRegister_Click;
+            lnkLogin.LinkClicked += (s, e) => {
+                new LoginForm().Show();
+                this.Hide();
+            };
 
             // Funcționalitate pentru afișarea parolei
             btnShowPass.MouseDown += (s, e) => { txtPassword.UseSystemPasswordChar = false; btnShowPass.Text = "🔒"; };

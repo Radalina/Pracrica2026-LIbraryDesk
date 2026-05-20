@@ -48,3 +48,4 @@ C:\Users\radal\source\repos\Library\Library\bin\CodexCheck\runtimes\win-x64\nati
 C:\Users\radal\source\repos\Library\Library\bin\CodexCheck\runtimes\win-x64\native\k5sprt64.dll
 C:\Users\radal\source\repos\Library\Library\bin\CodexCheck\runtimes\win-x64\native\krb5_64.dll
 C:\Users\radal\source\repos\Library\Library\bin\CodexCheck\runtimes\win-x64\native\krbcc64.dll
+C:\Users\radal\source\repos\Library\Library\obj\Debug\net10.0-windows\Library.sourcelink.json
